@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Root */
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+/* Body */
+body {
+  background: #050816;
+  color: white;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #22d3ee;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #06b6d4;
+}
+
+/* Selection */
+::selection {
+  background: #22d3ee;
+  color: white;
+}
+
+
+/* ======================================================
+   LIFESYNC DASHBOARD (scoped "ls-" utilities)
+   ====================================================== */
+
+/* Subtle tech grid behind the dashboard */
+.ls-grid {
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 30%, transparent 75%);
+}
+
+/* Robot artwork: transparent PNG with vibrant neon glow */
+.ls-robot {
+  filter: drop-shadow(0 0 25px rgba(56, 189, 248, 0.45)) drop-shadow(0 0 50px rgba(168, 85, 247, 0.3));
+  user-select: none;
+}
+
+/* Popover entrance */
+.ls-pop {
+  animation: ls-pop-in 0.16s ease-out;
+  transform-origin: top;
+}
+
+@keyframes ls-pop-in {
+  from { opacity: 0; transform: translateY(-4px) scale(0.98); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* Hero sparkles */
+.ls-twinkle {
+  animation: ls-twinkle 3.2s ease-in-out infinite;
+  box-shadow: 0 0 8px currentColor;
+}
+
+@keyframes ls-twinkle {
+  0%, 100% { opacity: 0.2; transform: scale(0.8); }
+  50%      { opacity: 1;   transform: scale(1.3); }
+}
+
+/* Thin scrollbar inside the sidebar */
+.ls-sidebar nav::-webkit-scrollbar { width: 4px; }
+.ls-sidebar nav::-webkit-scrollbar-track { background: transparent; }
+.ls-sidebar nav::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.25); }
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  .ls-dashboard *,
+  .ls-sidebar * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
