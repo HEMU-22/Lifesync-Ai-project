@@ -184,5 +184,38 @@ router.post(
   }
 );
 
+// ==========================
+// GET CURRENT USER PROFILE
+// ==========================
+router.get("/me", authMiddleware, async (req, res) => {
+  try {
+    const user = await User.findById(req.user.id).select("-password");
+    if (!user) {
+      return res.status(404).json({ success: false, message: "User not found" });
+    }
+
+    res.json({
+      success: true,
+      user: {
+        id: user._id,
+        name: user.name,
+        email: user.email,
+        role: user.role,
+        studentId: user.studentId || "",
+        year: user.year || "",
+        section: user.section || "",
+        branch: user.branch || "",
+        phone: user.phone || "",
+        contactEmail: user.contactEmail || "",
+        address: user.address || "",
+        avatarUrl: user.avatarUrl || "",
+        guardian: user.guardian || {},
+      },
+    });
+  } catch (error) {
+    console.error("Auth /me error:", error);
+    res.status(500).json({ success: false, message: error.message });
+  }
+});
 
 module.exports = router;

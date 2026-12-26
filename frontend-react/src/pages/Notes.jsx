@@ -11,6 +11,7 @@ import {
   FolderOpen,
 } from "lucide-react";
 import API from "../services/api";
+import { SkeletonGrid } from "../components/Skeleton";
 
 const CATEGORIES = ["All", "Academics", "Programming", "Farming", "General"];
 
@@ -270,9 +271,7 @@ export default function Notes() {
 
             {/* Notes Grid */}
             {loading ? (
-              <div className="flex h-48 items-center justify-center text-slate-400">
-                <RefreshCw className="h-6 w-6 animate-spin text-cyan-400" />
-              </div>
+              <SkeletonGrid count={4} />
             ) : filteredNotes.length === 0 ? (
               <div className="flex flex-col items-center justify-center rounded-3xl border border-white/10 bg-white/[0.02] p-12 text-center">
                 <FolderOpen className="h-12 w-12 text-slate-600" />

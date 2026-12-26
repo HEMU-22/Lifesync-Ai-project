@@ -1,7 +1,8 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
 import { AnimatePresence } from "framer-motion";
 
 import AuroraBackground from "./components/AuroraBackground";
+import PageTransition from "./components/PageTransition";
 
 // ==========================================
 // PUBLIC & AUTH
@@ -36,151 +37,51 @@ import Weather from "./pages/Weather";
 import Notes from "./pages/Notes";
 import StudyHub from "./pages/StudyHub";
 
+function AnimatedRoutes() {
+  const location = useLocation();
+
+  return (
+    <AnimatePresence mode="wait" initial={false}>
+      <Routes location={location} key={location.pathname}>
+        {/* PUBLIC & AUTHENTICATION */}
+        <Route path="/" element={<PageTransition><Landing /></PageTransition>} />
+        <Route path="/landing" element={<PageTransition><Landing /></PageTransition>} />
+        <Route path="/login" element={<PageTransition><Login /></PageTransition>} />
+        <Route path="/register" element={<PageTransition><Register /></PageTransition>} />
+
+        {/* MAIN LIFESYNC */}
+        <Route path="/dashboard" element={<PageTransition><Dashboard /></PageTransition>} />
+        <Route path="/chat" element={<PageTransition><Chat /></PageTransition>} />
+        <Route path="/analytics" element={<PageTransition><Analytics /></PageTransition>} />
+        <Route path="/profile" element={<PageTransition><Profile /></PageTransition>} />
+
+        {/* CAMPUS */}
+        <Route path="/campus" element={<PageTransition><Campus /></PageTransition>} />
+        <Route path="/faculty" element={<PageTransition><Faculty /></PageTransition>} />
+
+        {/* FARM ASSIST & TOOLS */}
+        <Route path="/farm-assist" element={<PageTransition><FarmAssist /></PageTransition>} />
+        <Route path="/weather" element={<PageTransition><Weather /></PageTransition>} />
+        <Route path="/notes" element={<PageTransition><Notes /></PageTransition>} />
+        <Route path="/study-hub" element={<PageTransition><StudyHub /></PageTransition>} />
+
+        {/* FALLBACK */}
+        <Route path="*" element={<PageTransition><Login /></PageTransition>} />
+      </Routes>
+    </AnimatePresence>
+  );
+}
+
 function App() {
   return (
     <BrowserRouter>
-
-      {/* ========================================
-          GLOBAL AURORA BACKGROUND
-      ======================================== */}
-
+      {/* GLOBAL AURORA BACKGROUND */}
       <AuroraBackground />
 
-      {/* ========================================
-          APPLICATION CONTENT
-      ======================================== */}
-
+      {/* APPLICATION CONTENT WITH PAGE TRANSITIONS */}
       <div className="relative z-10 min-h-screen">
-
-        <AnimatePresence mode="wait">
-
-          <Routes>
-
-            {/* ====================================
-                🌐 PUBLIC & AUTHENTICATION
-            ==================================== */}
-
-            <Route
-              path="/"
-              element={<Landing />}
-            />
-
-            <Route
-              path="/landing"
-              element={<Landing />}
-            />
-
-            <Route
-              path="/login"
-              element={<Login />}
-            />
-
-            <Route
-              path="/register"
-              element={<Register />}
-            />
-
-
-            {/* ====================================
-                🏠 MAIN LIFESYNC
-            ==================================== */}
-
-            <Route
-              path="/dashboard"
-              element={<Dashboard />}
-            />
-
-            <Route
-              path="/chat"
-              element={<Chat />}
-            />
-
-            <Route
-              path="/analytics"
-              element={<Analytics />}
-            />
-
-            <Route
-              path="/profile"
-              element={<Profile />}
-            />
-
-
-            {/* ====================================
-                🎓 CAMPUS
-            ==================================== */}
-
-            <Route
-              path="/campus"
-              element={<Campus />}
-            />
-
-
-            {/* ====================================
-                👨‍🏫 FACULTY
-            ==================================== */}
-
-            <Route
-              path="/faculty"
-              element={<Faculty />}
-            />
-
-
-            {/* ====================================
-                🌾 FARM ASSIST
-            ==================================== */}
-
-            <Route
-              path="/farm-assist"
-              element={<FarmAssist />}
-            />
-
-
-            {/* ====================================
-                🌤️ WEATHER
-            ==================================== */}
-
-            <Route
-              path="/weather"
-              element={<Weather />}
-            />
-
-
-            {/* ====================================
-                📝 NOTES
-            ==================================== */}
-
-            <Route
-              path="/notes"
-              element={<Notes />}
-            />
-
-
-            {/* ====================================
-                📚 STUDY HUB
-            ==================================== */}
-
-            <Route
-              path="/study-hub"
-              element={<StudyHub />}
-            />
-
-
-            {/* ====================================
-                ❌ 404 FALLBACK
-            ==================================== */}
-
-            <Route
-              path="*"
-              element={<Login />}
-            />
-
-          </Routes>
-
-        </AnimatePresence>
-
+        <AnimatedRoutes />
       </div>
-
     </BrowserRouter>
   );
 }

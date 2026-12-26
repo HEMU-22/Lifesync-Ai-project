@@ -1,0 +1,845 @@
+{
+  "groundnut": [
+    {
+      "disease_id": "groundnut_early_leaf_spot",
+      "name": "Early Leaf Spot (Cercospora arachidicola)",
+      "pathogen": "Cercospora arachidicola (Fungal)",
+      "symptoms": "Circular to irregular dark brown spots on the upper leaf surface surrounded by a prominent bright yellow halo; typically appears 30-35 days after sowing.",
+      "symptom_chips": [
+        "Dark brown leaf spots with yellow halos",
+        "Leaf spots appearing 30-35 days after sowing"
+      ],
+      "severity": "High",
+      "severity_guide": "Low: <10% leaf area affected; Medium: 10-25% defoliation; High: >25% leaf spotting with premature leaf drop.",
+      "cultural": "Intercrop groundnut with pearl millet (bajra) or pigeon pea (red gram), bury infected crop debris by deep summer ploughing, and sow early in the season.",
+      "organic": "Foliar spray of 5% Neem Seed Kernel Extract (NSKE) or 3% neem oil emulsion at initial symptom appearance.",
+      "biological": "Spray Pseudomonas fluorescens @ 10 g/litre or Trichoderma viride @ 5 g/litre as a prophylactic bio-control.",
+      "chemical": [
+        {
+          "product": "Mancozeb 75 WP",
+          "dose": "2 g/litre of water (1000 g/ha)",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "మ్యాంకోజెబ్ 75 WP (Mancozeb 75 WP)",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Carbendazim 12% + Mancozeb 63% WP",
+          "dose": "2 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "కార్బెండజిమ్ 12% + మ్యాంకోజెబ్ 63% WP (Carbendazim 12% + Mancozeb 63% WP)",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Chlorothalonil 75 WP",
+          "dose": "2 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "క్లోరోథలోనిల్ 75 WP (Chlorothalonil 75 WP)",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Practice 2-3 year crop rotation with cereals such as maize, sorghum, or pearl millet.",
+        "Remove and destroy volunteer groundnut plants and harvest debris.",
+        "Grow tolerant/moderately resistant cultivars recommended by ICAR-DGR or state agricultural universities."
+      ],
+      "translations": {
+        "te": {
+          "name": "ముందస్తు ఆకు మచ్చ తెగులు / టిక్కా (Early Leaf Spot)",
+          "summary": "ఆకుల పైభాగంలో పసుపు వలయంతో కూడిన ముదురు గోధుమ రంగు మచ్చలు విత్తిన 30-35 రోజులకు కనిపిస్తాయి.",
+          "organicRemedy": "సేంద్రీయ: 5% వేప గింజల కషాయం (NSKE) లేదా 3% వేప నూనె పిచికారీ చేయండి. జీవ: (Pseudomonas fluorescens @ 10 g/litre). సాగు: సజ్జ లేదా కందితో అంతరపంట వేయండి.",
+          "prevention": [
+            "మొక్కజొన్న, జొన్న లేదా సజ్జ వంటి తృణధాన్యాలతో 2-3 సంవత్సరాల పంట మార్పిడి చేయండి.",
+            "పొలంలోని పంట అవశేషాలను తొలగించి నాశనం చేయండి.",
+            "ICAR-DGR సిఫార్సు చేసిన తెగులును తట్టుకునే రకాలను సాగు చేయండి."
+          ]
+        },
+        "hi": {
+          "name": "अगेती पत्ती धब्बा रोग / टिक्का (Early Leaf Spot)",
+          "summary": "बुवाई के 30-35 दिन बाद पत्तियों की ऊपरी सतह पर पीले घेरे वाले गहरे भूरे धब्बे दिखाई देते हैं।",
+          "organicRemedy": "जैविक: 5% नीम बीज अर्क (NSKE) या 3% नीम तेल का छिड़काव करें। जैव-नियंत्रण: (Pseudomonas fluorescens @ 10 g/litre)। कृषि उपाय: बाजरा या अरहर के साथ अंतरफसल लगाएँ।",
+          "prevention": [
+            "मक्का, ज्वार या बाजरा के साथ 2-3 वर्ष का फसल चक्र अपनाएँ।",
+            "पिछली फसल के अवशेष और स्वयं उगे पौधों को नष्ट करें।",
+            "ICAR-DGR द्वारा अनुशंसित रोग-सहनशील किस्में उगाएँ।"
+          ]
+        },
+        "ta": {
+          "name": "ஆரம்ப இலைப்புள்ளி நோய் / டிக்கா (Early Leaf Spot)",
+          "summary": "விதைத்த 30-35 நாட்களில் இலைகளின் மேற்பரப்பில் மஞ்சள் வளையத்துடன் அடர் பழுப்பு புள்ளிகள் தோன்றும்.",
+          "organicRemedy": "இயற்கை: 5% வேப்பங்கொட்டை கரைசல் (NSKE) அல்லது 3% வேப்ப எண்ணெய் தெளிக்கவும். உயிரியல்: (Pseudomonas fluorescens @ 10 g/litre). சாகுபடி: கம்பு அல்லது துவரையுடன் ஊடுபயிர் செய்யவும்.",
+          "prevention": [
+            "மக்காச்சோளம், சோளம் அல்லது கம்புடன் 2-3 ஆண்டுகள் பயிர் சுழற்சி செய்யவும்.",
+            "பாதிக்கப்பட்ட பயிர் கழிவுகளை அகற்றி அழிக்கவும்.",
+            "ICAR-DGR / TNAU பரிந்துரைத்த நோய் எதிர்ப்பு ரகங்களைப் பயிரிடவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಆರಂಭಿಕ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ / ಟಿಕ್ಕಾ (Early Leaf Spot)",
+          "summary": "ಬಿತ್ತನೆಯ 30-35 ದಿನಗಳಲ್ಲಿ ಎಲೆಗಳ ಮೇಲ್ಭಾಗದಲ್ಲಿ ಹಳದಿ ವೃತ್ತದೊಂದಿಗೆ ಗಾಢ ಕಂದು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+          "organicRemedy": "ಸಾವಯವ: 5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಅಥವಾ 3% ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ. ಜೈವಿಕ: (Pseudomonas fluorescens @ 10 g/litre). ಕೃಷಿ: ಸಜ್ಜೆ ಅಥವಾ ತೊಗರಿಯೊಂದಿಗೆ ಅಂತರಬೆಳೆ ಬೆಳೆಯಿರಿ.",
+          "prevention": [
+            "ಮೆಕ್ಕೆಜೋಳ, ಜೋಳ ಅಥವಾ ಸಜ್ಜೆಯೊಂದಿಗೆ 2-3 ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಮಾಡಿ.",
+            "ಸೋಂಕಿತ ಬೆಳೆ ಅವಶೇಷಗಳನ್ನು ತೆಗೆದು ನಾಶಪಡಿಸಿ.",
+            "ICAR-DGR ಶಿಫಾರಸು ಮಾಡಿದ ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬಳಸಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Diseases"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "groundnut_late_leaf_spot",
+      "name": "Late Leaf Spot (Phaeoisariopsis personata)",
+      "pathogen": "Phaeoisariopsis personata / Nothopassalora personata (Fungal)",
+      "symptoms": "Smaller, nearly circular, dark brown to black spots predominantly on the lower leaf surface with little or no yellow halo; appears 50-60 days after sowing and causes severe premature defoliation.",
+      "symptom_chips": [
+        "Dark spots on lower leaf surface without halo",
+        "Severe premature leaf drop"
+      ],
+      "severity": "High",
+      "severity_guide": "Low: sparse black spots on lower canopy; Medium: spots coalescing on mid-canopy; High: severe defoliation reducing pod filling.",
+      "cultural": "Avoid dense sowing, remove volunteer groundnut plants before sowing, and rotate with non-host cereal crops.",
+      "organic": "Prophylactic spray of 5% NSKE or 2% neem oil at 45 days after sowing.",
+      "biological": "Foliar application of Trichoderma viride @ 5 g/litre or Pseudomonas fluorescens @ 10 g/litre.",
+      "chemical": [
+        {
+          "product": "Chlorothalonil 75 WP",
+          "dose": "2 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "క్లోరోథలోనిల్ 75 WP (Chlorothalonil 75 WP)",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Hexaconazole 5 EC",
+          "dose": "1 ml/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "హెక్సాకొనజోల్ 5 EC (Hexaconazole 5 EC)",
+          "dose_te": "లీటరు నీటికి 1 మి.లీ.",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Tebuconazole 25.9 EC",
+          "dose": "1 ml/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "టెబుకొనజోల్ 25.9 EC (Tebuconazole 25.9 EC)",
+          "dose_te": "లీటరు నీటికి 1 మి.లీ.",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Deep summer ploughing to bury infected leaf litter.",
+        "Follow recommended spacing and balanced potash nutrition.",
+        "Adopt ICAR-DGR / SAU recommended late leaf spot tolerant varieties."
+      ],
+      "translations": {
+        "te": {
+          "name": "ఆలస్యపు ఆకు మచ్చ తెగులు (Late Leaf Spot)",
+          "summary": "విత్తిన 50-60 రోజులకు ఆకుల అడుగు భాగంలో పసుపు వలయం లేని నల్లని మచ్చలు ఏర్పడి ఆకులు రాలిపోతాయి.",
+          "organicRemedy": "సేంద్రీయ: 45 రోజులకు 5% NSKE లేదా 2% వేప నూనె పిచికారీ చేయండి. జీవ: (Trichoderma viride @ 5 g/litre). సాగు: దట్టంగా విత్తకండి, తృణధాన్యాలతో పంట మార్పిడి చేయండి.",
+          "prevention": [
+            "వేసవిలో లోతుగా దుక్కి దున్ని రాలిన ఆకులను భూమిలో కలపండి.",
+            "సిఫార్సు చేసిన దూరం మరియు పొటాష్ పోషకాలను పాటించండి.",
+            "తెగులును తట్టుకునే రకాలను ఎంచుకోండి."
+          ]
+        },
+        "hi": {
+          "name": "पछेती पत्ती धब्बा रोग (Late Leaf Spot)",
+          "summary": "बुवाई के 50-60 दिन बाद पत्तियों की निचली सतह पर बिना पीले घेरे वाले काले धब्बे बनते हैं और पत्तियाँ गिरने लगती हैं।",
+          "organicRemedy": "जैविक: 45 दिन पर 5% NSKE या 2% नीम तेल छिड़कें। जैव: (Trichoderma viride @ 5 g/litre)। कृषि: घनी बुवाई न करें और अनाज फसलों से फसल चक्र अपनाएँ।",
+          "prevention": [
+            "गर्मी में गहरी जुताई कर संक्रमित पत्तियों को मिट्टी में दबाएँ।",
+            "सही दूरी और संतुलित पोटाश पोषण बनाए रखें।",
+            "ICAR-DGR अनुशंसित सहनशील किस्में अपनाएँ।"
+          ]
+        },
+        "ta": {
+          "name": "பின் இலைப்புள்ளி நோய் (Late Leaf Spot)",
+          "summary": "விதைத்த 50-60 நாட்களில் இலையின் அடிப்பகுதியில் மஞ்சள் வளையமில்லாத கருப்பு புள்ளிகள் தோன்றி இலைகள் உதிரும்.",
+          "organicRemedy": "இயற்கை: 45-வது நாளில் 5% NSKE அல்லது 2% வேப்ப எண்ணெய் தெளிக்கவும். உயிரியல்: (Trichoderma viride @ 5 g/litre).",
+          "prevention": [
+            "கோடையில் ஆழ உழவு செய்து உதிர்ந்த இலைகளை மண்ணில் புதைக்கவும்.",
+            "பரிந்துரைக்கப்பட்ட இடைவெளி மற்றும் பொட்டாஷ் உரமிடலைப் பின்பற்றவும்.",
+            "நோய் எதிர்ப்பு ரகங்களைப் பயிரிடவும்."
+          ]
+        },
+        "kn": {
+          "name": "ತಡವಾದ ಎಲೆ ಚುಕ್ಕೆ ರೋಗ (Late Leaf Spot)",
+          "summary": "ಬಿತ್ತನೆಯ 50-60 ದಿನಗಳಲ್ಲಿ ಎಲೆಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಹಳದಿ ವೃತ್ತವಿಲ್ಲದ ಕಪ್ಪು ಚುಕ್ಕೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಉದುರುತ್ತವೆ.",
+          "organicRemedy": "ಸಾವಯವ: 45 ದಿನಗಳಲ್ಲಿ 5% NSKE ಅಥವಾ 2% ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ. ಜೈವಿಕ: (Trichoderma viride @ 5 g/litre).",
+          "prevention": [
+            "ಬೇಸಿಗೆಯಲ್ಲಿ ಆಳವಾಗಿ ಉಳುಮೆ ಮಾಡಿ ಸೋಂಕಿತ ಎಲೆಗಳನ್ನು ಮಣ್ಣಿನಲ್ಲಿ ಹೂಳಿ.",
+            "ಸರಿಯಾದ ಅಂತರ ಮತ್ತು ಸಮತೋಲಿತ ಪೊಟ್ಯಾಷ್ ಪೋಷಣೆ ಅನುಸರಿಸಿ.",
+            "ರೋಗ ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬೆಳೆಯಿರಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Late Leaf Spot"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "groundnut_rust",
+      "name": "Groundnut Rust (Puccinia arachidis)",
+      "pathogen": "Puccinia arachidis (Fungal)",
+      "symptoms": "Orange-reddish brown pustules (uredosori) erupting on the lower leaf surface that rupture to release reddish-brown powdery spores; infected leaves turn necrotic and dry up while remaining attached to the plant.",
+      "symptom_chips": [
+        "Orange-reddish brown rust pustules on lower leaves"
+      ],
+      "severity": "High",
+      "severity_guide": "Low: isolated pustules on lower leaves; Medium: pustules spreading across canopy; High: widespread leaf scorching and shrivelled kernels.",
+      "cultural": "Avoid staggered sowing in the same locality, destroy volunteer groundnut plants, and intercrop with pearl millet or sorghum.",
+      "organic": "Spray wettable sulphur 80 WP @ 2 g/litre or 5% NSKE at early pustule detection.",
+      "biological": "Spray Verticillium lecanii or Pseudomonas fluorescens @ 10 g/litre as a supportive bio-agent.",
+      "chemical": [
+        {
+          "product": "Chlorothalonil 75 WP",
+          "dose": "2 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "క్లోరోథలోనిల్ 75 WP (Chlorothalonil 75 WP)",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Mancozeb 75 WP",
+          "dose": "2.5 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "మ్యాంకోజెబ్ 75 WP (Mancozeb 75 WP)",
+          "dose_te": "లీటరు నీటికి 2.5 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Hexaconazole 5 EC",
+          "dose": "1 ml/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "హెక్సాకొనజోల్ 5 EC (Hexaconazole 5 EC)",
+          "dose_te": "లీటరు నీటికి 1 మి.లీ.",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Maintain a groundnut-free fallow period between consecutive crops.",
+        "Sow synchronously with neighbouring fields to break the rust inoculum cycle.",
+        "Use rust-tolerant varieties recommended by ICAR-DGR / TNAU."
+      ],
+      "translations": {
+        "te": {
+          "name": "వేరుశనగ తుప్పు తెగులు (Groundnut Rust)",
+          "summary": "ఆకుల అడుగు భాగంలో నారింజ-ఎరుపు గోధుమ రంగు పొక్కులు ఏర్పడి ఆకులు ఎండిపోయి మొక్కపైనే ఉండిపోతాయి.",
+          "organicRemedy": "సేంద్రీయ: (Wettable Sulphur 80 WP @ 2 g/litre) లేదా 5% NSKE పిచికారీ చేయండి. జీవ: (Pseudomonas fluorescens @ 10 g/litre).",
+          "prevention": [
+            "రెండు వేరుశనగ పంటల మధ్య విరామం ఉంచండి.",
+            "పక్క పొలాలతో కలిసి ఒకే సమయంలో విత్తనం వేయండి.",
+            "తుప్పు తెగులును తట్టుకునే రకాలను వాడండి."
+          ]
+        },
+        "hi": {
+          "name": "मूंगफली का रतुआ रोग (Groundnut Rust)",
+          "summary": "पत्तियों की निचली सतह पर नारंगी-लाल भूरे दाने उभरते हैं और पत्तियाँ सूखकर पौधे पर ही चिपकी रह जाती हैं।",
+          "organicRemedy": "जैविक: (Wettable Sulphur 80 WP @ 2 g/litre) या 5% NSKE का छिड़काव करें। जैव: (Pseudomonas fluorescens @ 10 g/litre)।",
+          "prevention": [
+            "लगातार दो मूंगफली फसलों के बीच अंतराल रखें।",
+            "आस-पास के खेतों के साथ एक ही समय पर बुवाई करें।",
+            "रतुआ-सहनशील किस्मों का चुनाव करें।"
+          ]
+        },
+        "ta": {
+          "name": "நிலக்கடலை துரு நோய் (Groundnut Rust)",
+          "summary": "இலையின் அடிப்பகுதியில் ஆரஞ்சு-செம்பழுப்பு கொப்புளங்கள் தோன்றி இலைகள் காய்ந்து செடியிலேயே ஒட்டியிருக்கும்.",
+          "organicRemedy": "இயற்கை: (Wettable Sulphur 80 WP @ 2 g/litre) அல்லது 5% NSKE தெளிக்கவும். உயிரியல்: (Pseudomonas fluorescens @ 10 g/litre).",
+          "prevention": [
+            "தொடர்ச்சியான நிலக்கடலை பயிர்களுக்கு இடையே இடைவெளி விடவும்.",
+            "அருகிலுள்ள வயல்களுடன் ஒரே நேரத்தில் விதைக்கவும்.",
+            "துரு நோய் எதிர்ப்பு ரகங்களைப் பயன்படுத்தவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಕಡಲೆಕಾಯಿ ತುಕ್ಕು ರೋಗ (Groundnut Rust)",
+          "summary": "ಎಲೆಗಳ ಕೆಳಭಾಗದಲ್ಲಿ ಕಿತ್ತಳೆ-ಕೆಂಪು ಕಂದು ಗುಳ್ಳೆಗಳು ಕಾಣಿಸಿಕೊಂಡು ಎಲೆಗಳು ಒಣಗಿ ಗಿಡದಲ್ಲೇ ಉಳಿಯುತ್ತವೆ.",
+          "organicRemedy": "ಸಾವಯವ: (Wettable Sulphur 80 WP @ 2 g/litre) ಅಥವಾ 5% NSKE ಸಿಂಪಡಿಸಿ. ಜೈವಿಕ: (Pseudomonas fluorescens @ 10 g/litre).",
+          "prevention": [
+            "ಎರಡು ಕಡಲೆಕಾಯಿ ಬೆಳೆಗಳ ನಡುವೆ ವಿರಾಮ ನೀಡಿ.",
+            "ಅಕ್ಕಪಕ್ಕದ ಹೊಲಗಳೊಂದಿಗೆ ಒಂದೇ ಸಮಯದಲ್ಲಿ ಬಿತ್ತನೆ ಮಾಡಿ.",
+            "ತುಕ್ಕು ನಿರೋಧಕ ತಳಿಗಳನ್ನು ಬಳಸಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Rust"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "groundnut_bud_necrosis",
+      "name": "Peanut Bud Necrosis Disease / PBND (Groundnut bud necrosis virus)",
+      "pathogen": "Groundnut bud necrosis orthotospovirus (Viral, vectored by Thrips palmi)",
+      "symptoms": "Faint chlorotic spots and concentric rings on young quadrifoliate leaflets, followed by terminal bud necrosis, plant stunting, proliferation of axillary shoots, and small distorted leaflets.",
+      "symptom_chips": [
+        "Terminal bud necrosis & stunted shoots",
+        "Chlorotic rings on young leaflets"
+      ],
+      "severity": "Critical",
+      "severity_guide": "Early infection (<30 DAS) causes near-total yield loss; late infection causes localized shoot stunting and shrivelled pods.",
+      "cultural": "Maintain optimum plant density, sow early at monsoon onset, and grow 4-6 border rows of fast-growing tall barrier crops (pearl millet, sorghum, or maize) to block migrating thrips.",
+      "organic": "Install blue/yellow sticky traps (15 traps/acre) and spray 5% NSKE or 2% neem oil to deter thrips vectors.",
+      "biological": "Conserve natural predators (ladybird beetles, Orius bugs) by avoiding broad-spectrum early sprays.",
+      "chemical": [
+        {
+          "product": "Imidacloprid 17.8 SL (thrips vector control only; no chemical cure for virus)",
+          "dose": "Refer to product label / consult KVK",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "ఇమిడాక్లోప్రిడ్ 17.8 SL (Imidacloprid 17.8 SL)",
+          "dose_te": null,
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Thiamethoxam 25 WG (thrips vector control only)",
+          "dose": "Refer to product label / consult KVK",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "థయామెథాక్సామ్ 25 WG (Thiamethoxam 25 WG)",
+          "dose_te": null,
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Rogue and destroy infected plants during the first 30 days if incidence is low.",
+        "Keep fields and bunds free of weed hosts (e.g., Parthenium, Commelina).",
+        "Select PBND-tolerant varieties (e.g., Kadiri 6, TAG 24, or state-recommended cultivars)."
+      ],
+      "translations": {
+        "te": {
+          "name": "వేరుశనగ మొగ్గ కుళ్ళు వైరస్ (Peanut Bud Necrosis / PBND)",
+          "summary": "లేత ఆకులపై పసుపు వలయాలు ఏర్పడి, చిగురు ఎండిపోయి మొక్క గుబురుగా, గిడసబారిపోతుంది. ఇది తామర పురుగుల ద్వారా వ్యాపిస్తుంది.",
+          "organicRemedy": "సేంద్రీయ: ఎకరాకు 15 నీలం/పసుపు జిగురు అట్టలు అమర్చండి; 5% NSKE లేదా 2% వేప నూనె పిచికారీ చేయండి. సాగు: పొలం చుట్టూ 4-6 వరుసల సజ్జ లేదా జొన్న సరిహద్దు పంట వేయండి.",
+          "prevention": [
+            "మొదటి 30 రోజుల్లో వ్యాధి సోకిన మొక్కలను పీకి నాశనం చేయండి.",
+            "గట్లపై కలుపు మొక్కలను శుభ్రంగా తొలగించండి.",
+            "Kadiri 6, TAG 24 వంటి తట్టుకునే రకాలను సాగు చేయండి."
+          ]
+        },
+        "hi": {
+          "name": "मूंगफली कली सड़न विषाणु रोग (Peanut Bud Necrosis / PBND)",
+          "summary": "नई पत्तियों पर हल्के पीले छल्ले बनते हैं और ऊपरी कली सूखकर पौधा बौना व झाड़ीदार हो जाता है। यह थ्रिप्स कीट से फैलता है।",
+          "organicRemedy": "जैविक: 15 नीले/पीले चिपचिपे ट्रैप प्रति एकड़ लगाएँ; 5% NSKE या 2% नीम तेल छिड़कें। कृषि: खेत के चारों ओर बाजरा, ज्वार या मक्का की 4-6 कतारें लगाएँ।",
+          "prevention": [
+            "पहले 30 दिनों में रोगग्रस्त पौधों को उखाड़कर नष्ट करें।",
+            "मेड़ों से खरपतवार साफ रखें।",
+            "PBND-सहनशील किस्में (Kadiri 6, TAG 24) चुनें।"
+          ]
+        },
+        "ta": {
+          "name": "நிலக்கடலை மொட்டு கருகல் வைரஸ் (Peanut Bud Necrosis / PBND)",
+          "summary": "இளம் இலைகளில் மஞ்சள் வளையங்கள் தோன்றி, நுனி மொட்டு கருகி செடி குட்டையாகும். இது இலைப்பேன்களால் பரவுகிறது.",
+          "organicRemedy": "இயற்கை: ஏக்கருக்கு 15 நீல/மஞ்சள் ஒட்டும் பொறிகள் வைக்கவும்; 5% NSKE அல்லது 2% வேப்ப எண்ணெய் தெளிக்கவும். சாகுபடி: வரப்பைச் சுற்றி கம்பு அல்லது சோளம் 4-6 வரிசை பயிரிடவும்.",
+          "prevention": [
+            "முதல் 30 நாட்களில் பாதிக்கப்பட்ட செடிகளைப் பிடுங்கி அழிக்கவும்.",
+            "வயல் வரப்புகளில் களைகளை நீக்கவும்.",
+            "நோய் எதிர்ப்பு ரகங்களைப் பயன்படுத்தவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಕಡಲೆಕಾಯಿ ಮೊಗ್ಗು ಕೊಳೆ ವೈರಸ್ (Peanut Bud Necrosis / PBND)",
+          "summary": "ಎಳೆಯ ಎಲೆಗಳಲ್ಲಿ ಹಳದಿ ಉಂಗುರಗಳು ಕಾಣಿಸಿಕೊಂಡು, ತುದಿ ಮೊಗ್ಗು ಒಣಗಿ ಗಿಡ ಕುಂಠಿತವಾಗುತ್ತದೆ. ಇದು ಥ್ರಿಪ್ಸ್ ಕೀಟದಿಂದ ಹರಡುತ್ತದೆ.",
+          "organicRemedy": "ಸಾವಯವ: ಎಕರೆಗೆ 15 ನೀಲಿ/ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ; 5% NSKE ಅಥವಾ 2% ಬೇವಿನ ಎಣ್ಣೆ ಸಿಂಪಡಿಸಿ. ಕೃಷಿ: ಹೊಲದ ಸುತ್ತ 4-6 ಸಾಲು ಸಜ್ಜೆ ಅಥವಾ ಜೋಳ ಬೆಳೆಯಿರಿ.",
+          "prevention": [
+            "ಮೊದಲ 30 ದಿನಗಳಲ್ಲಿ ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ಕಿತ್ತು ನಾಶಪಡಿಸಿ.",
+            "ಬದುಗಳ ಮೇಲಿನ ಕಳೆಗಳನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+            "ರೋಗ ಸಹಿಷ್ಣು ತಳಿಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Bud Necrosis"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "groundnut_stem_rot",
+      "name": "Stem Rot / Sclerotium Wilt (Sclerotium rolfsii)",
+      "pathogen": "Sclerotium rolfsii (Soil-borne Fungal)",
+      "symptoms": "Sudden yellowing and wilting of branches or whole plants; white cottony fan-like mycelial mat and small brown mustard-seed-like sclerotia at the stem base/collar region and rotting pods.",
+      "symptom_chips": [
+        "White cottony fungal growth at stem base",
+        "Sudden wilting with mustard-like fungal beads at collar"
+      ],
+      "severity": "High",
+      "severity_guide": "Low: <5% plants wilted in patches; Medium: 5-15% patch mortality; High: >15% stem and pod rot.",
+      "cultural": "Deep summer ploughing (20-25 cm) to bury sclerotia, avoid throwing soil onto lower stems during intercultivation, and rotate with cereal crops (sorghum/maize).",
+      "organic": "Apply well-decomposed Farm Yard Manure (FYM) enriched with neem cake @ 250 kg/ha before sowing.",
+      "biological": "Seed treatment with Trichoderma viride or Trichoderma harzianum @ 4-10 g/kg seed and soil application @ 2.5 kg/ha mixed with 50 kg FYM.",
+      "chemical": [
+        {
+          "product": "Tebuconazole 25.9 EC (spot soil drenching)",
+          "dose": "Refer to product label / consult KVK",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "టెబుకొనజోల్ 25.9 EC (Tebuconazole 25.9 EC)",
+          "dose_te": null,
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Carbendazim 50 WP (spot soil drenching)",
+          "dose": "1 g/litre of water",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "కార్బెండజిమ్ 50 WP (Carbendazim 50 WP)",
+          "dose_te": "లీటరు నీటికి 1 గ్రాము",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Ensure good field drainage and avoid excessive irrigation near the collar zone.",
+        "Control foliar leaf spots so fallen dead leaves do not fuel Sclerotium growth on soil surface.",
+        "Use certified disease-free seed treated with bio-agents."
+      ],
+      "translations": {
+        "te": {
+          "name": "కాండం కుళ్ళు తెగులు (Stem Rot / Sclerotium Wilt)",
+          "summary": "మొక్క అడుగు భాగంలో తెల్లని దూది వంటి బూజు మరియు ఆవగింజల్లాంటి గోధుమ రంగు గడ్డలు ఏర్పడి మొక్క హఠాత్తుగా వాడిపోతుంది.",
+          "organicRemedy": "సేంద్రీయ: విత్తే ముందు హెక్టారుకు 250 kg వేప పిండిని పశువుల ఎరువుతో వేయండి. జీవ: (Trichoderma viride @ 4-10 g/kg seed) విత్తన శుద్ధి చేయండి.",
+          "prevention": [
+            "పొలంలో నీరు నిల్వ ఉండకుండా మంచి మురుగునీటి సౌకర్యం కల్పించండి.",
+            "ఆకు మచ్చ తెగులును అరికట్టి రాలిన ఆకులు నేలపై చేరకుండా చూడండి.",
+            "ధృవీకరించబడిన విత్తనాలను మాత్రమే వాడండి."
+          ]
+        },
+        "hi": {
+          "name": "तना सड़न / स्क्लेरोशियम उकठा रोग (Stem Rot)",
+          "summary": "पौधे के तने के आधार पर सफ़ेद रुई जैसा फफूंद और सरसों के दानों जैसे भूरे कण दिखते हैं तथा पौधा अचानक मुरझा जाता है।",
+          "organicRemedy": "जैविक: बुवाई से पहले 250 kg/ha नीम की खली गोबर की खाद में मिलाकर डालें। जैव: (Trichoderma viride @ 4-10 g/kg seed) से बीज उपचार करें।",
+          "prevention": [
+            "खेत में जल निकासी अच्छी रखें और तने के पास अधिक सिंचाई से बचें।",
+            "पत्ती धब्बा रोग नियंत्रित करें ताकि गिरी पत्तियाँ फफूंद न बढ़ाएँ।",
+            "प्रमाणित एवं जैव-उपचारित बीज का उपयोग करें।"
+          ]
+        },
+        "ta": {
+          "name": "தண்டு அழுகல் நோய் (Stem Rot / Sclerotium Wilt)",
+          "summary": "செடியின் அடிப்பாகத்தில் வெள்ளை பஞ்சு போன்ற பூஞ்சையும் கடுகு போன்ற பழுப்பு மணிகளும் தோன்றி செடி திடீரென வாடும்.",
+          "organicRemedy": "இயற்கை: விதைப்புக்கு முன் 250 kg/ha வேப்பம் புண்ணாக்கு இடவும். உயிரியல்: (Trichoderma viride @ 4-10 g/kg seed) விதை நேர்த்தி செய்யவும்.",
+          "prevention": [
+            "வயலில் நல்ல வடிகால் வசதியை உறுதி செய்யவும்.",
+            "இலைப்புள்ளி நோயைக் கட்டுப்படுத்தி உதிர்ந்த இலைகள் சேராமல் தடுக்கவும்.",
+            "சான்றளிக்கப்பட்ட விதைகளைப் பயன்படுத்தவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಕಾಂಡ ಕೊಳೆ ರೋಗ (Stem Rot / Sclerotium Wilt)",
+          "summary": "ಗಿಡದ ಬುಡದಲ್ಲಿ ಬಿಳಿ ಹತ್ತಿಯಂತಹ ಶಿಲೀಂಧ್ರ ಮತ್ತು ಸಾಸಿವೆ ಕಾಳಿನಂತಹ ಕಂದು ಗುಂಡಿಗಳು ಕಾಣಿಸಿಕೊಂಡು ಗಿಡ ಹಠಾತ್ತನೆ ಬಾಡುತ್ತದೆ.",
+          "organicRemedy": "ಸಾವಯವ: ಬಿತ್ತನೆಗೆ ಮುನ್ನ 250 kg/ha ಬೇವಿನ ಹಿಂಡಿಯನ್ನು ಕೊಟ್ಟಿಗೆ ಗೊಬ್ಬರದೊಂದಿಗೆ ಹಾಕಿ. ಜೈವಿಕ: (Trichoderma viride @ 4-10 g/kg seed) ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+          "prevention": [
+            "ಹೊಲದಲ್ಲಿ ಉತ್ತಮ ನೀರು ಬಸಿಯುವ ವ್ಯವಸ್ಥೆ ಮಾಡಿ.",
+            "ಎಲೆ ಚುಕ್ಕೆ ರೋಗ ನಿಯಂತ್ರಿಸಿ ಉದುರಿದ ಎಲೆಗಳು ಸಂಗ್ರಹವಾಗದಂತೆ ನೋಡಿಕೊಳ್ಳಿ.",
+            "ಪ್ರಮಾಣೀಕೃತ ಬೀಜಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Stem Rot"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "groundnut_collar_rot",
+      "name": "Collar Rot / Crown Rot (Aspergillus niger)",
+      "pathogen": "Aspergillus niger (Seed- and Soil-borne Fungal)",
+      "symptoms": "Pre-emergence seed rotting and post-emergence seedling damping-off; circular light brown water-soaked lesion at the collar region covered with black sooty fungal spore masses causing rapid seedling collapse.",
+      "symptom_chips": [
+        "Black sooty spores at seedling collar",
+        "Seedling collapse at soil line"
+      ],
+      "severity": "High",
+      "severity_guide": "Most destructive within 2-4 weeks of sowing in sandy soils under high soil temperature and moisture stress.",
+      "cultural": "Avoid deep sowing (sow at 4-5 cm depth), prevent mechanical damage to seed testa during shelling, and avoid moisture stress at seedling stage.",
+      "organic": "Amend soil with neem cake or castor cake and well-rotted FYM prior to sowing.",
+      "biological": "Seed treatment with Trichoderma viride @ 4 g/kg seed or Pseudomonas fluorescens @ 10 g/kg seed.",
+      "chemical": [
+        {
+          "product": "Thiram 75 DS (seed treatment)",
+          "dose": "3 g/kg seed",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "థైరామ్ 75 DS (Thiram 75 DS)",
+          "dose_te": "కిలో విత్తనానికి 3 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Carbendazim 50 WP (seed treatment)",
+          "dose": "2 g/kg seed",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "కార్బెండజిమ్ 50 WP (Carbendazim 50 WP)",
+          "dose_te": "కిలో విత్తనానికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Tebuconazole 2 DS (seed treatment)",
+          "dose": "1.5 g/kg seed",
+          "registration_number": null,
+          "cibrc_registered": true,
+          "product_te": "టెబుకొనజోల్ 2 DS (Tebuconazole 2 DS)",
+          "dose_te": "కిలో విత్తనానికి 1.5 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Always use undamaged, bold, certified seed kernels.",
+        "Treat seeds with bio-fungicide or recommended seed dresser before sowing.",
+        "Follow crop rotation with cereals and avoid sowing in excessively hot dry soils."
+      ],
+      "translations": {
+        "te": {
+          "name": "మొదలు కుళ్ళు తెగులు (Collar Rot / Aspergillus niger)",
+          "summary": "విత్తిన 2-4 వారాల్లో మొలక మొదలు వద్ద నల్లని పొడి వంటి బూజు ఏర్పడి మొలకలు కుళ్ళి పడిపోతాయి.",
+          "organicRemedy": "సేంద్రీయ: విత్తే ముందు వేప పిండి లేదా ఆముదం పిండిని నేలలో కలపండి. జీవ: (Trichoderma viride @ 4 g/kg seed) విత్తన శుద్ధి చేయండి.",
+          "prevention": [
+            "దెబ్బతినని, బలమైన ధృవీకరించబడిన విత్తనాలను మాత్రమే వాడండి.",
+            "విత్తే ముందు విత్తన శుద్ధి తప్పనిసరిగా చేయండి.",
+            "4-5 సెం.మీ లోతులో మాత్రమే విత్తండి."
+          ]
+        },
+        "hi": {
+          "name": "कॉलर सड़न / जड़ गलन रोग (Collar Rot)",
+          "summary": "बुवाई के 2-4 सप्ताह में अंकुर के आधार पर काली कालिख जैसी फफूंद जम जाती है और पौधे गिरकर सूख जाते हैं।",
+          "organicRemedy": "जैविक: बुवाई से पहले खेत में नीम या अरंडी की खली मिलाएँ। जैव: (Trichoderma viride @ 4 g/kg seed) से बीज उपचार करें।",
+          "prevention": [
+            "हमेशा साबुत, स्वस्थ और प्रमाणित बीज का उपयोग करें।",
+            "बुवाई से पहले बीज उपचार अवश्य करें।",
+            "अधिक गहराई में बुवाई न करें (4-5 सेमी गहराई रखें)।"
+          ]
+        },
+        "ta": {
+          "name": "வேர் அழுகல் / காலர் அழுகல் நோய் (Collar Rot)",
+          "summary": "விதைத்த 2-4 வாரங்களில் நாற்றின் அடிப்பகுதியில் கருப்பு பூஞ்சை படிந்து நாற்றுகள் சாய்ந்து விடும்.",
+          "organicRemedy": "இயற்கை: விதைப்புக்கு முன் வேப்பம் புண்ணாக்கு இடவும். உயிரியல்: (Trichoderma viride @ 4 g/kg seed) விதை நேர்த்தி செய்யவும்.",
+          "prevention": [
+            "சேதமடையாத, தரமான சான்றளிக்கப்பட்ட விதைகளைப் பயன்படுத்தவும்.",
+            "விதைப்புக்கு முன் விதை நேர்த்தி செய்யவும்.",
+            "4-5 செ.மீ ஆழத்தில் மட்டுமே விதைக்கவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಕಾಲರ್ ಕೊಳೆ ರೋಗ (Collar Rot)",
+          "summary": "ಬಿತ್ತನೆಯ 2-4 ವಾರಗಳಲ್ಲಿ ಸಸಿಯ ಬುಡದಲ್ಲಿ ಕಪ್ಪು ಶಿಲೀಂಧ್ರದ ಪುಡಿ ಕಾಣಿಸಿಕೊಂಡು ಸಸಿಗಳು ಕುಸಿಯುತ್ತವೆ.",
+          "organicRemedy": "ಸಾವಯವ: ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೇವಿನ ಹಿಂಡಿ ಮಣ್ಣಿನಲ್ಲಿ ಬೆರೆಸಿ. ಜೈವಿಕ: (Trichoderma viride @ 4 g/kg seed) ಬೀಜೋಪಚಾರ ಮಾಡಿ.",
+          "prevention": [
+            "ಹಾನಿಯಾಗದ, ಪ್ರಮಾಣೀಕೃತ ಬೀಜಗಳನ್ನು ಮಾತ್ರ ಬಳಸಿ.",
+            "ಬಿತ್ತನೆಗೆ ಮುನ್ನ ಬೀಜೋಪಚಾರ ತಪ್ಪದೆ ಮಾಡಿ.",
+            "4-5 ಸೆಂ.ಮೀ ಆಳದಲ್ಲಿ ಮಾತ್ರ ಬಿತ್ತನೆ ಮಾಡಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-DGR Junagadh (https://dgr.icar.gov.in/)",
+        "TNAU Agritech Portal — Groundnut Collar Rot"
+      ],
+      "last_verified": "2026-12-26"
+    }
+  ],
+  "tomato": [
+    {
+      "disease_id": "tomato_early_blight",
+      "name": "Early Blight (Alternaria solani)",
+      "pathogen": "Alternaria solani (Fungal)",
+      "symptoms": "Concentric brown-black circular rings with yellow halos on older leaves.",
+      "symptom_chips": [
+        "Concentric brown-black rings on older leaves",
+        "Yellow halos around dark leaf spots"
+      ],
+      "severity": "Medium",
+      "severity_guide": "Low: spots on lower leaves; Medium: spreading to mid-canopy; High: heavy defoliation exposing fruits to sunscald.",
+      "cultural": "Stake plants for canopy airflow, mulch soil beds, remove lower leaves touching the soil, and rotate away from solanaceous crops for 2-3 seasons.",
+      "organic": "Spray 5% Neem Seed Kernel Extract (NSKE) or Trichoderma viride @ 10 g/litre at initial symptom appearance.",
+      "biological": "Foliar application of Trichoderma viride @ 10 g/litre or Pseudomonas fluorescens @ 10 g/litre.",
+      "chemical": [
+        {
+          "product": "Mancozeb 75 WP",
+          "product_te": "మ్యాంకోజెబ్ 75 WP (Mancozeb 75 WP)",
+          "dose": "2 g/litre of water",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "registration_number": null,
+          "cibrc_registered": true,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Chlorothalonil 75 WP",
+          "product_te": "క్లోరోథలోనిల్ 75 WP (Chlorothalonil 75 WP)",
+          "dose": "2 g/litre of water",
+          "dose_te": "లీటరు నీటికి 2 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "registration_number": null,
+          "cibrc_registered": true,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Avoid overhead watering; irrigate at the root zone in the morning.",
+        "Remove and destroy lower leaves touching the soil.",
+        "Practice 2-3 year crop rotation avoiding tomato, brinjal, chilli, and potato."
+      ],
+      "translations": {
+        "te": {
+          "name": "ముందస్తు ఆకుమాడు తెగులు (Early Blight)",
+          "summary": "పాత ఆకులపై పసుపు వలయాలతో కూడిన గోధుమ-నలుపు వృత్తాకార వలయాలు కనిపిస్తాయి.",
+          "organicRemedy": "సేంద్రీయ: 5% వేప గింజల కషాయం (NSKE) లేదా ట్రైకోడెర్మా విరిడి (Trichoderma viride) లీటరు నీటికి 10 గ్రాములు చొప్పున పిచికారీ చేయండి. సాగు: మొక్కలకు ఊతం కట్టండి మరియు నేలను తాకే కింది ఆకులను తొలగించండి.",
+          "prevention": [
+            "పై నుండి నీరు చల్లడం మానివేసి, ఉదయం వేళల్లో మొక్కల మొదళ్ళకు మాత్రమే నీరు పెట్టండి.",
+            "నేలను తాకే కింది ఆకులను తొలగించి నాశనం చేయండి.",
+            "టమాటా, వంకాయ, మిరప, బంగాళాదుంప లేకుండా 2-3 సంవత్సరాల పంట మార్పిడి చేయండి."
+          ]
+        },
+        "hi": {
+          "name": "अगेती झुलसा रोग (Early Blight)",
+          "summary": "पुरानी पत्तियों पर पीले घेरे के साथ भूरे-काले संकेंद्रित छल्ले दिखाई देते हैं।",
+          "organicRemedy": "जैविक: 5% नीम बीज अर्क (NSKE) या (Trichoderma viride) 10 ग्राम प्रति लीटर पानी में मिलाकर छिड़काव करें। कृषि: पौधों को सहारा दें और मिट्टी को छूने वाली निचली पत्तियाँ हटाएँ।",
+          "prevention": [
+            "ऊपर से सिंचाई न करें; सुबह के समय जड़ों के पास पानी दें।",
+            "मिट्टी को छूने वाली निचली पत्तियों को हटाकर नष्ट करें।",
+            "टमाटर, बैंगन, मिर्च और आलू से हटकर 2-3 वर्ष का फसल चक्र अपनाएँ।"
+          ]
+        },
+        "ta": {
+          "name": "ஆரம்ப கருகல் நோய் (Early Blight)",
+          "summary": "பழைய இலைகளில் மஞ்சள் வளையத்துடன் பழுப்பு-கருப்பு வட்ட வளையங்கள் தோன்றும்.",
+          "organicRemedy": "இயற்கை: 5% வேப்பங்கொட்டை கரைசல் (NSKE) அல்லது (Trichoderma viride) லிட்டருக்கு 10 கிராம் தெளிக்கவும்.",
+          "prevention": [
+            "மேலிருந்து நீர் தெளிப்பதைத் தவிர்த்து வேர்ப்பகுதியில் நீர் பாய்ச்சவும்.",
+            "மண்ணைத் தொடும் கீழ் இலைகளை அகற்றி அழிக்கவும்.",
+            "2-3 ஆண்டுகள் பயிர் சுழற்சி முறையைப் பின்பற்றவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಆರಂಭಿಕ ಅಂಗಮಾರಿ ರೋಗ (Early Blight)",
+          "summary": "ಹಳೆಯ ಎಲೆಗಳ ಮೇಲೆ ಹಳದಿ ವೃತ್ತದೊಂದಿಗೆ ಕಂದು-ಕಪ್ಪು ಉಂಗುರಗಳು ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತವೆ.",
+          "organicRemedy": "ಸಾವಯವ: 5% ಬೇವಿನ ಬೀಜದ ಕಷಾಯ (NSKE) ಅಥವಾ (Trichoderma viride) ಲೀಟರ್ ನೀರಿಗೆ 10 ಗ್ರಾಂ ಸಿಂಪಡಿಸಿ.",
+          "prevention": [
+            "ಮೇಲಿನಿಂದ ನೀರು ಸಿಂಪಡಿಸದೆ ಬೆಳಿಗ್ಗೆ ಬೇರಿನ ಭಾಗಕ್ಕೆ ನೀರು ನೀಡಿ.",
+            "ಮಣ್ಣನ್ನು ಮುಟ್ಟುವ ಕೆಳಗಿನ ಎಲೆಗಳನ್ನು ತೆಗೆದು ನಾಶಪಡಿಸಿ.",
+            "2-3 ವರ್ಷಗಳ ಬೆಳೆ ಪರಿವರ್ತನೆ ಅನುಸರಿಸಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-IIHR Bengaluru (https://iihr.res.in/)",
+        "TNAU Agritech Portal — Tomato Diseases"
+      ],
+      "last_verified": "2026-12-26"
+    },
+    {
+      "disease_id": "tomato_leaf_curl_virus",
+      "name": "Tomato Leaf Curl Virus (ToLCV)",
+      "pathogen": "Begomovirus (Viral, vectored by Whitefly Bemisia tabaci)",
+      "symptoms": "Upward curling, puckering, stunting of plants, and reduced leaf size transmitted by whiteflies.",
+      "symptom_chips": [
+        "Upward curling & puckering of leaves",
+        "Stunted plants with small curled leaves"
+      ],
+      "severity": "High",
+      "severity_guide": "Early infection causes severe stunting and negligible fruit set.",
+      "cultural": "Raise seedlings under 40-mesh insect-proof net, plant border barrier rows of maize or sorghum, and rogue infected plants immediately.",
+      "organic": "Install yellow sticky traps (15 traps/acre) and spray 2% horticultural mineral oil or 5% NSKE.",
+      "biological": "Conserve natural predators of whiteflies by avoiding unnecessary broad-spectrum sprays.",
+      "chemical": [
+        {
+          "product": "Imidacloprid 17.8 SL",
+          "product_te": "ఇమిడాక్లోప్రిడ్ 17.8 SL (Imidacloprid 17.8 SL)",
+          "dose": "0.3 ml/litre of water",
+          "dose_te": "లీటరు నీటికి 0.3 మి.లీ.",
+          "pre_harvest_interval_days": null,
+          "registration_number": null,
+          "cibrc_registered": true,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        },
+        {
+          "product": "Thiamethoxam 25 WG",
+          "product_te": "థయామెథాక్సామ్ 25 WG (Thiamethoxam 25 WG)",
+          "dose": "0.5 g/litre of water",
+          "dose_te": "లీటరు నీటికి 0.5 గ్రాములు",
+          "pre_harvest_interval_days": null,
+          "registration_number": null,
+          "cibrc_registered": true,
+          "usage_te": null,
+          "precautions_te": null,
+          "expert_reviewed_te": false,
+          "reviewer_te": null,
+          "reviewed_date_te": null
+        }
+      ],
+      "prevention": [
+        "Raise tomato nursery under 40-mesh insect-proof nylon net.",
+        "Plant border barrier crops like maize or sorghum around the field.",
+        "Rogue and destroy infected plants early to stop whitefly spread."
+      ],
+      "translations": {
+        "te": {
+          "name": "టమాటా ఆకు ముడత వైరస్ (Tomato Leaf Curl Virus)",
+          "summary": "తెల్లదోమ ద్వారా వ్యాపించే ఈ వైరస్ వల్ల ఆకులు పైకి ముడుచుకుని, మొక్కలు గిడసబారిపోతాయి.",
+          "organicRemedy": "సేంద్రీయ: ఎకరాకు 15 పసుపు జిగురు అట్టలు అమర్చండి; 5% వేప గింజల కషాయం (NSKE) పిచికారీ చేయండి. సాగు: 40-మెష్ నైలాన్ వల కింద నారు పెంచండి.",
+          "prevention": [
+            "40-మెష్ కీటక నిరోధక వల కింద నారు పెంచండి.",
+            "పొలం చుట్టూ మొక్కజొన్న లేదా జొన్న సరిహద్దు పంటలు వేయండి.",
+            "వ్యాధి సోకిన మొక్కలను ప్రారంభ దశలోనే పీకి నాశనం చేయండి."
+          ]
+        },
+        "hi": {
+          "name": "टमाटर पर्ण कुंचन विषाणु (Tomato Leaf Curl Virus)",
+          "summary": "सफ़ेद मक्खी से फैलने वाले इस विषाणु के कारण पत्तियाँ ऊपर की ओर मुड़ जाती हैं और पौधे बौने रह जाते हैं।",
+          "organicRemedy": "जैविक: 15 पीले चिपचिपे ट्रैप प्रति एकड़ लगाएँ और 5% NSKE का छिड़काव करें। कृषि: 40-मेश कीट-रोधी जाली में नर्सरी उगाएँ।",
+          "prevention": [
+            "40-मेश नायलॉन जाली में स्वस्थ नर्सरी तैयार करें।",
+            "खेत के चारों ओर मक्का या ज्वार की सीमा फसल लगाएँ।",
+            "संक्रमित पौधों को शुरू में ही उखाड़कर नष्ट करें।"
+          ]
+        },
+        "ta": {
+          "name": "தக்காளி இலை சுருட்டல் வைரஸ் (Tomato Leaf Curl Virus)",
+          "summary": "வெள்ளை ஈக்களால் பரவும் இந்த வைரஸால் இலைகள் மேல்நோக்கி சுருண்டு செடிகள் வளர்ச்சி குன்றும்.",
+          "organicRemedy": "இயற்கை: ஏக்கருக்கு 15 மஞ்சள் ஒட்டும் பொறிகள் வைக்கவும்; 5% NSKE தெளிக்கவும்.",
+          "prevention": [
+            "40-மெஷ் பூச்சி தடுப்பு வலையின் கீழ் நாற்றங்கால் வளர்க்கவும்.",
+            "வயலைச் சுற்றி மக்காச்சோளம் அல்லது சோளம் பயிரிடவும்.",
+            "பாதிக்கப்பட்ட செடிகளை ஆரம்பத்திலேயே அகற்றவும்."
+          ]
+        },
+        "kn": {
+          "name": "ಟೊಮ್ಯಾಟೊ ಎಲೆ ಸುರುಳಿ ವೈರಸ್ (Tomato Leaf Curl Virus)",
+          "summary": "ಬಿಳಿನೊಣದಿಂದ ಹರಡುವ ಈ ವೈರಸ್‌ನಿಂದ ಎಲೆಗಳು ಮೇಲ್ಮುಖವಾಗಿ ಸುರುಳಿಯಾಗಿ ಗಿಡ ಕುಂಠಿತವಾಗುತ್ತದೆ.",
+          "organicRemedy": "ಸಾವಯವ: ಎಕರೆಗೆ 15 ಹಳದಿ ಅಂಟು ಬಲೆಗಳನ್ನು ಅಳವಡಿಸಿ; 5% NSKE ಸಿಂಪಡಿಸಿ.",
+          "prevention": [
+            "40-ಮೆಶ್ ಕೀಟ ನಿರೋಧಕ ಬಲೆಯ ಕೆಳಗೆ ಸಸಿಮಡಿ ಬೆಳೆಸಿ.",
+            "ಹೊಲದ ಸುತ್ತ ಮೆಕ್ಕೆಜೋಳ ಅಥವಾ ಜೋಳದ ಗಡಿ ಬೆಳೆ ಹಾಕಿ.",
+            "ರೋಗಪೀಡಿತ ಗಿಡಗಳನ್ನು ಆರಂಭದಲ್ಲೇ ಕಿತ್ತು ನಾಶಪಡಿಸಿ."
+          ]
+        }
+      },
+      "expert_verification_required": true,
+      "sources": [
+        "ICAR-IIHR Bengaluru (https://iihr.res.in/)",
+        "TNAU Agritech Portal — Tomato Leaf Curl Virus"
+      ],
+      "last_verified": "2026-12-26"
+    }
+  ]
+}

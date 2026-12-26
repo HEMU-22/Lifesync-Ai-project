@@ -1,5 +1,6 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
+import Magnetic from "../components/Magnetic";
 import {
   ArrowRight,
   BookOpen,
@@ -127,29 +128,33 @@ export default function Landing() {
             </div>
           </div>
 
-          {/* Portal cards */}
+          {/* Portal cards with Magnetic UI */}
           <div className="mx-auto mt-7 grid max-w-5xl gap-4 md:grid-cols-2">
-            <button onClick={goToWorkspace} className="group flex min-h-[132px] items-center gap-4 rounded-3xl border border-blue-200 bg-gradient-to-r from-sky-100/95 to-blue-200/95 p-4 text-left text-[#071b49] shadow-[0_18px_35px_rgba(0,30,90,0.25)] transition hover:-translate-y-1 sm:p-5">
-              <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-blue-500/15 text-blue-700">
-                <GraduationCap className="h-12 w-12" />
-              </div>
-              <div className="min-w-0 flex-1">
-                <div className="flex items-center gap-2 text-lg font-black sm:text-xl"><GraduationCap className="h-5 w-5 text-blue-600" /> Student Portal</div>
-                <p className="mt-2 text-sm font-medium leading-snug">Academic dashboard, attendance, timetable, assignments, exams.</p>
-              </div>
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-600 text-white transition group-hover:translate-x-1"><ArrowRight className="h-5 w-5" /></span>
-            </button>
+            <Magnetic strength={0.12} maxDistance={10} radius={250} className="w-full flex h-full" glow={true}>
+              <button onClick={goToWorkspace} className="w-full group flex min-h-[132px] items-center gap-4 rounded-3xl border border-blue-200 bg-gradient-to-r from-sky-100/95 to-blue-200/95 p-4 text-left text-[#071b49] shadow-[0_18px_35px_rgba(0,30,90,0.25)] transition hover:-translate-y-1 sm:p-5">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-blue-500/15 text-blue-700">
+                  <GraduationCap className="h-12 w-12" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-2 text-lg font-black sm:text-xl"><GraduationCap className="h-5 w-5 text-blue-600" /> Student Portal</div>
+                  <p className="mt-2 text-sm font-medium leading-snug">Academic dashboard, attendance, timetable, assignments, exams.</p>
+                </div>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-600 text-white transition group-hover:translate-x-1"><ArrowRight className="h-5 w-5" /></span>
+              </button>
+            </Magnetic>
 
-            <button onClick={goToWorkspace} className="group flex min-h-[132px] items-center gap-4 rounded-3xl border border-green-200 bg-gradient-to-r from-green-100/95 to-emerald-200/95 p-4 text-left text-[#071b49] shadow-[0_18px_35px_rgba(0,30,90,0.25)] transition hover:-translate-y-1 sm:p-5">
-              <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-green-500/15 text-green-700">
-                <Sprout className="h-12 w-12" />
-              </div>
-              <div className="min-w-0 flex-1">
-                <div className="flex items-center gap-2 text-lg font-black sm:text-xl"><Leaf className="h-5 w-5 text-green-600" /> Farmer Assist</div>
-                <p className="mt-2 text-sm font-medium leading-snug">Weather intelligence, crop doctor, farming assistance, AI farmer chat.</p>
-              </div>
-              <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-green-600 text-white transition group-hover:translate-x-1"><ArrowRight className="h-5 w-5" /></span>
-            </button>
+            <Magnetic strength={0.12} maxDistance={10} radius={250} className="w-full flex h-full" glow={true}>
+              <button onClick={goToWorkspace} className="w-full group flex min-h-[132px] items-center gap-4 rounded-3xl border border-green-200 bg-gradient-to-r from-green-100/95 to-emerald-200/95 p-4 text-left text-[#071b49] shadow-[0_18px_35px_rgba(0,30,90,0.25)] transition hover:-translate-y-1 sm:p-5">
+                <div className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl bg-green-500/15 text-green-700">
+                  <Sprout className="h-12 w-12" />
+                </div>
+                <div className="min-w-0 flex-1">
+                  <div className="flex items-center gap-2 text-lg font-black sm:text-xl"><Leaf className="h-5 w-5 text-green-600" /> Farmer Assist</div>
+                  <p className="mt-2 text-sm font-medium leading-snug">Weather intelligence, crop doctor, farming assistance, AI farmer chat.</p>
+                </div>
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-green-600 text-white transition group-hover:translate-x-1"><ArrowRight className="h-5 w-5" /></span>
+              </button>
+            </Magnetic>
           </div>
         </div>
       </section>

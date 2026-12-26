@@ -25,7 +25,8 @@ import {
    API
    ========================================================= */
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL =
+  import.meta.env.VITE_API_URL || "http://localhost:5001";
 
 /* =========================================================
    INDIAN STATES
@@ -1180,7 +1181,26 @@ function Campus() {
 
       console.log("Fetching attendance for student:", studentId);
 
-      const response = await fetch(`${API_BASE_URL}/api/attendance`);
+      const token = localStorage.getItem("token");
+      const headers = { "Content-Type": "application/json" };
+      if (token) {
+        headers["Authorization"] = `Bearer ${token}`;
+      }
+
+      let response;
+      try {
+        response = await fetch(`${API_BASE_URL}/api/attendance/student/${encodeURIComponent(studentId)}`, {
+          headers,
+        });
+      } catch (networkErr) {
+        console.warn("Primary student attendance endpoint failed, trying fallback:", networkErr);
+      }
+
+      if (!response || !response.ok) {
+        response = await fetch(`${API_BASE_URL}/api/student-attendance/${encodeURIComponent(studentId)}`, {
+          headers,
+        });
+      }
 
       if (!response.ok) {
         throw new Error(`Attendance API error: ${response.status}`);
@@ -1192,16 +1212,17 @@ function Campus() {
         throw new Error("Invalid attendance response from server.");
       }
 
-      // Only use records belonging to the logged-in student.
-      const studentRecords = data.records.filter((record) => {
-        const recordStudentId = record.studentId;
-
-        return (
-          recordStudentId !== undefined &&
-          recordStudentId !== null &&
-          String(recordStudentId).trim() === studentId
-        );
-      });
+      // If backend returned filtered records, use them directly, else filter
+      const studentRecords = data.records.length > 0 && data.records[0].studentId
+        ? data.records.filter((record) => {
+            const recordStudentId = record.studentId;
+            return (
+              recordStudentId !== undefined &&
+              recordStudentId !== null &&
+              String(recordStudentId).trim().toLowerCase() === studentId.toLowerCase()
+            );
+          })
+        : data.records;
 
       console.log("Student attendance records:", studentRecords);
 
@@ -2406,61 +2427,54 @@ function Learning({ subjects }) {
    ASSIGNMENTS
    ========================================================= */
 
-function Assignments() {
-  const assignments = [
-    {
-      subject: "Programming in Java",
-      title: "Java Programming Exercise",
-      due: "15 Aug 2026",
-      status: "Pending",
-    },
-    {
-      subject: "Natural Language Processing",
-      title: "NLP Mini Assignment",
-      due: "18 Aug 2026",
-      status: "Pending",
-    },
-    {
-      subject: "Data Science",
-      title: "Data Analysis Task",
-      due: "20 Aug 2026",
-      status: "Submitted",
-    },
-  ];
+function Assignments({ items = [] }) {
+  const hasItems = Array.isArray(items) && items.length > 0;
 
   return (
     <Panel title="Assignments">
-      <div className="space-y-4">
-        {assignments.map((item) => (
-          <div
-            key={item.title}
-            className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-950 p-5 md:flex-row md:items-center"
-          >
-            <div>
-              <p className="text-sm text-cyan-400">
-                {item.subject}
-              </p>
-
-              <h3 className="mt-1 font-bold">
-                {item.title}
-              </h3>
-
-              <p className="mt-1 text-sm text-slate-500">
-                Due: {item.due}
-              </p>
-            </div>
-
-            <span
-              className={`rounded-full px-4 py-2 text-sm ${item.status === "Submitted"
-                ? "bg-emerald-400/10 text-emerald-400"
-                : "bg-yellow-400/10 text-yellow-400"
-                }`}
+      {hasItems ? (
+        <div className="space-y-4">
+          {items.map((item) => (
+            <div
+              key={item.title}
+              className="flex flex-col justify-between gap-4 rounded-2xl border border-slate-800 bg-slate-950 p-5 md:flex-row md:items-center"
             >
-              {item.status}
-            </span>
+              <div>
+                <p className="text-sm text-cyan-400">
+                  {item.subject}
+                </p>
+
+                <h3 className="mt-1 font-bold">
+                  {item.title}
+                </h3>
+
+                <p className="mt-1 text-sm text-slate-500">
+                  Due: {item.due}
+                </p>
+              </div>
+
+              <span
+                className={`rounded-full px-4 py-2 text-sm ${item.status === "Submitted"
+                  ? "bg-emerald-400/10 text-emerald-400"
+                  : "bg-yellow-400/10 text-yellow-400"
+                  }`}
+              >
+                {item.status}
+              </span>
+            </div>
+          ))}
+        </div>
+      ) : (
+        <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-800 bg-slate-950/60 p-10 text-center">
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-cyan-500/10 text-cyan-400 mb-3 ring-1 ring-cyan-500/20">
+            <FileText size={28} />
           </div>
-        ))}
-      </div>
+          <h4 className="text-base font-bold text-slate-200">No Assignments Currently Pending</h4>
+          <p className="mt-1.5 max-w-sm text-xs leading-5 text-slate-400">
+            All coursework is up to date or awaiting publishing by department faculty. New submissions will appear here once assigned.
+          </p>
+        </div>
+      )}
     </Panel>
   );
 }
@@ -2469,22 +2483,33 @@ function Assignments() {
    EXAMS
    ========================================================= */
 
-function Exams() {
+function Exams({ schedule = [] }) {
+  const hasSchedule = Array.isArray(schedule) && schedule.length > 0;
+
   return (
     <Panel title="Examinations">
-      <div className="grid gap-4 md:grid-cols-2">
-        <ExamCard
-          title="Internal Assessment 1"
-          date="25 Aug 2026"
-          type="Internal"
-        />
-
-        <ExamCard
-          title="Semester Examination"
-          date="Coming Soon"
-          type="University Exam"
-        />
-      </div>
+      {hasSchedule ? (
+        <div className="grid gap-4 md:grid-cols-2">
+          {schedule.map((exam) => (
+            <ExamCard
+              key={exam.title}
+              title={exam.title}
+              date={exam.date}
+              type={exam.type}
+            />
+          ))}
+        </div>
+      ) : (
+        <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-800 bg-slate-950/60 p-10 text-center">
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-amber-500/10 text-amber-400 mb-3 ring-1 ring-amber-500/20">
+            <CalendarDays size={28} />
+          </div>
+          <h4 className="text-base font-bold text-slate-200">No Active Examination Schedule</h4>
+          <p className="mt-1.5 max-w-sm text-xs leading-5 text-slate-400">
+            Upcoming internal assessments and end-semester dates will be posted after timetable release by the academic coordinator.
+          </p>
+        </div>
+      )}
     </Panel>
   );
 }
@@ -2566,58 +2591,65 @@ function HallTicket({
    RESULTS
    ========================================================= */
 
-function Results() {
-  const results = [
-    ["Programming in Java", "A"],
-    ["Natural Language Processing", "A+"],
-    ["Fundamentals of Data Science", "A"],
-    ["Object Oriented Programming", "B+"],
-  ];
+function Results({ records = [] }) {
+  const hasRecords = Array.isArray(records) && records.length > 0;
 
   return (
     <Panel title="Results">
-      <div className="overflow-x-auto">
-        <table className="w-full text-left">
-          <thead>
-            <tr className="border-b border-slate-800 text-slate-500">
-              <th className="p-4">
-                Subject
-              </th>
+      {hasRecords ? (
+        <div className="overflow-x-auto">
+          <table className="w-full text-left">
+            <thead>
+              <tr className="border-b border-slate-800 text-slate-500">
+                <th className="p-4">
+                  Subject
+                </th>
 
-              <th className="p-4">
-                Grade
-              </th>
+                <th className="p-4">
+                  Grade
+                </th>
 
-              <th className="p-4">
-                Status
-              </th>
-            </tr>
-          </thead>
+                <th className="p-4">
+                  Status
+                </th>
+              </tr>
+            </thead>
 
-          <tbody>
-            {results.map(
-              ([subject, grade]) => (
-                <tr
-                  key={subject}
-                  className="border-b border-slate-900"
-                >
-                  <td className="p-4">
-                    {subject}
-                  </td>
+            <tbody>
+              {records.map(
+                ([subject, grade, status]) => (
+                  <tr
+                    key={subject}
+                    className="border-b border-slate-900"
+                  >
+                    <td className="p-4">
+                      {subject}
+                    </td>
 
-                  <td className="p-4 font-bold text-cyan-400">
-                    {grade}
-                  </td>
+                    <td className="p-4 font-bold text-cyan-400">
+                      {grade}
+                    </td>
 
-                  <td className="p-4 text-emerald-400">
-                    Pass
-                  </td>
-                </tr>
-              )
-            )}
-          </tbody>
-        </table>
-      </div>
+                    <td className="p-4 text-emerald-400">
+                      {status || "Pass"}
+                    </td>
+                  </tr>
+                )
+              )}
+            </tbody>
+          </table>
+        </div>
+      ) : (
+        <div className="flex flex-col items-center justify-center rounded-2xl border border-dashed border-slate-800 bg-slate-950/60 p-10 text-center">
+          <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-violet-500/10 text-violet-400 mb-3 ring-1 ring-violet-500/20">
+            <Trophy size={28} />
+          </div>
+          <h4 className="text-base font-bold text-slate-200">Results Awaiting Publication</h4>
+          <p className="mt-1.5 max-w-sm text-xs leading-5 text-slate-400">
+            Official semester examination grades and evaluation marks will be published here upon verification by the university examination board.
+          </p>
+        </div>
+      )}
     </Panel>
   );
 }

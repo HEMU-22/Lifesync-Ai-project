@@ -12,6 +12,7 @@ import {
   Mic,
 } from "lucide-react";
 import { NAV_ITEMS } from "./navItems";
+import Magnetic from "./Magnetic";
 
 // Searchable destinations — every entry maps to an existing route.
 const SEARCH_ITEMS = [
@@ -213,17 +214,19 @@ function Navbar({ title = "Dashboard", icon: TitleIcon, notifications = [], onMe
       <div className="ml-auto flex items-center gap-1.5 sm:gap-3 md:ml-0">
         {/* Notifications */}
         <div className="relative">
-          <button
-            type="button"
-            onClick={toggleNotifications}
-            aria-label="Notifications"
-            className="relative rounded-xl p-2.5 text-slate-300 transition hover:bg-white/10 hover:text-white"
-          >
-            <Bell className="h-5 w-5" />
-            {unread > 0 && (
-              <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-gradient-to-br from-pink-500 to-rose-500 ring-2 ring-[#060a1c]" />
-            )}
-          </button>
+          <Magnetic strength={0.25} maxDistance={6} radius={60}>
+            <button
+              type="button"
+              onClick={toggleNotifications}
+              aria-label="Notifications"
+              className="relative rounded-xl p-2.5 text-slate-300 transition hover:bg-white/10 hover:text-white"
+            >
+              <Bell className="h-5 w-5" />
+              {unread > 0 && (
+                <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full bg-gradient-to-br from-pink-500 to-rose-500 ring-2 ring-[#060a1c]" />
+              )}
+            </button>
+          </Magnetic>
 
           {menu === "notifications" && (
             <div className="ls-pop absolute right-0 top-[calc(100%+8px)] w-80 overflow-hidden rounded-2xl border border-white/10 bg-[#0b1028]/95 shadow-2xl backdrop-blur-2xl">

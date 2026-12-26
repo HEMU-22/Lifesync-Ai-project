@@ -77,15 +77,32 @@ function Weather() {
 
   if (loading) {
     return (
-      <div className="min-h-screen bg-slate-950 text-white flex items-center justify-center">
-        <div className="text-center">
-          <div className="text-6xl animate-bounce">🌤️</div>
-          <h2 className="text-2xl font-bold mt-5">
-            Loading LifeSync Weather...
-          </h2>
-          <p className="text-slate-400 mt-2">
-            Getting your latest weather information
-          </p>
+      <div className="min-h-screen bg-slate-950 text-white p-4 md:p-8 overflow-y-auto">
+        <div className="max-w-7xl mx-auto space-y-8">
+          <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+            <div className="space-y-2">
+              <Skeleton className="h-4 w-32" rounded="rounded-md" />
+              <Skeleton className="h-10 w-64" rounded="rounded-xl" />
+              <Skeleton className="h-4 w-48" rounded="rounded-md" />
+            </div>
+            <Skeleton className="h-16 w-48" rounded="rounded-2xl" />
+          </div>
+
+          <div className="rounded-[2rem] border border-white/10 bg-white/[0.03] backdrop-blur-2xl p-6 md:p-10 space-y-6">
+            <div className="flex items-center gap-6">
+              <Skeleton className="h-20 w-20 shrink-0" rounded="rounded-full" />
+              <div className="space-y-2 flex-1">
+                <Skeleton className="h-12 w-40" rounded="rounded-xl" />
+                <Skeleton className="h-5 w-60" rounded="rounded-md" />
+              </div>
+            </div>
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-4">
+              <Skeleton className="h-24 w-full" rounded="rounded-2xl" />
+              <Skeleton className="h-24 w-full" rounded="rounded-2xl" />
+              <Skeleton className="h-24 w-full" rounded="rounded-2xl" />
+              <Skeleton className="h-24 w-full" rounded="rounded-2xl" />
+            </div>
+          </div>
         </div>
       </div>
     );

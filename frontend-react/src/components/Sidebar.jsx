@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { motion, AnimatePresence } from "framer-motion";
 import { useNavigate, useLocation } from "react-router-dom";
 import { Bot, LogOut, Plus, Settings, Sparkles, X } from "lucide-react";
 import { NAV_ITEMS } from "./navItems";
@@ -103,13 +104,15 @@ function Sidebar({ open = false, onClose = () => {} }) {
         </div>
 
         {/* NEW CHAT */}
-        <button
+        <motion.button
           type="button"
           onClick={() => goTo("/chat")}
-          className="relative mb-5 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-400 via-sky-500 to-violet-500 px-4 py-3 text-sm font-bold text-white shadow-[0_8px_30px_rgba(56,189,248,0.35)] transition hover:-translate-y-0.5 hover:shadow-[0_10px_40px_rgba(139,92,246,0.45)] active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+          whileHover={{ scale: 1.02, y: -1 }}
+          whileTap={{ scale: 0.98 }}
+          className="relative mb-5 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-cyan-400 via-sky-500 to-violet-500 px-4 py-3 text-sm font-bold text-white shadow-[0_8px_30px_rgba(56,189,248,0.35)] transition-shadow hover:shadow-[0_10px_40px_rgba(139,92,246,0.45)] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
         >
           <Plus className="h-4 w-4" strokeWidth={3} /> New Chat
-        </button>
+        </motion.button>
 
         {/* MENU SCROLL AREA */}
         <nav className="relative min-h-0 flex-1 overflow-y-auto overscroll-contain pr-1">
@@ -121,25 +124,32 @@ function Sidebar({ open = false, onClose = () => {} }) {
             {NAV_ITEMS.map(({ label, icon: Icon, path, tint }) => {
               const active = location.pathname === path;
               return (
-                <li key={path}>
+                <li key={path} className="relative">
                   <button
                     type="button"
                     onClick={() => goTo(path)}
                     aria-current={active ? "page" : undefined}
-                    className={`group flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-all duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/60 ${
+                    className={`group relative flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-sm font-medium transition-colors duration-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-400/60 ${
                       active
-                        ? "bg-gradient-to-r from-blue-600/90 via-indigo-500/80 to-violet-600/80 text-white shadow-[0_6px_24px_rgba(99,102,241,0.4)]"
-                        : "text-slate-300 hover:bg-white/[0.06] hover:text-white"
+                        ? "text-white shadow-[0_6px_24px_rgba(99,102,241,0.35)]"
+                        : "text-slate-300 hover:text-white hover:bg-white/[0.04]"
                     }`}
                   >
+                    {active && (
+                      <motion.div
+                        layoutId="sidebar-active-indicator"
+                        className="absolute inset-0 rounded-xl bg-gradient-to-r from-blue-600/90 via-indigo-500/80 to-violet-600/80"
+                        transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                      />
+                    )}
                     <span
-                      className={`flex h-8 w-8 items-center justify-center rounded-lg transition ${
+                      className={`relative z-10 flex h-8 w-8 items-center justify-center rounded-lg transition-transform duration-200 group-hover:scale-110 ${
                         active ? "bg-white/15" : "bg-white/[0.04] group-hover:bg-white/[0.08]"
                       }`}
                     >
-                      <Icon className={`h-[18px] w-[18px] ${active ? "text-white" : tint}`} />
+                      <Icon className={`h-[18px] w-[18px] transition-transform duration-200 group-hover:scale-105 ${active ? "text-white" : tint}`} />
                     </span>
-                    {label}
+                    <span className="relative z-10 font-medium tracking-wide">{label}</span>
                   </button>
                 </li>
               );
